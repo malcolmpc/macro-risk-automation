@@ -1,0 +1,12 @@
+# Ignore the virtual environment
+venv/
+
+# Ignore your private API keys
+.env
+
+# Ignore the database (we usually track code, not the data itself)
+*.db
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
